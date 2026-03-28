@@ -1,5 +1,5 @@
 # Enterprise-Cloud-Security-Assessment
-Security Assessment and Control Gap Analysis [NIST Cybersecurity Framework 2.0]
+Enterprise Cloud Security Assessment and Control Gap Analysis [NIST Cybersecurity Framework 2.0]
 
 This project applies the NIST Cybersecurity Framework 2.0 (CSF 2.0) to evaluate the cybersecurity risks of outsourcing cloud storage to an external third-party vendor, modeled on a mid-sized public university in Alberta, Canada usingMicrosoft Azure and Microsoft 365 as its primary cloud environment. 
 
